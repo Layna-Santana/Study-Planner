@@ -1,0 +1,5 @@
+{
+  "name": "Study Planner",
+  "description": "A cute, pink-themed study planner with Sanrio characters to help you organize your college tasks. It automatically sorts your to-do list and uses AI to suggest the best study schedule.",
+  "requestFramePermissions": []
+}
